@@ -19,26 +19,26 @@ My projects focus on working with real-world datasets, investigating data qualit
 
 ### Excel Projects
 
-1. **[NYC Bus Breakdowns & Delays Analysis](./NYC-Bus-Analysis/)**
+1. **[NYC Bus Breakdowns & Delays Analysis]
    - Analyzed New York City bus breakdown and delay incidents.
    - Cleaned and standardized over 282,000 records.
    - Investigated incident causes, contractors, boroughs, and delay patterns.
 
-2. **[U.S. Public Debt Analysis](./US-Debt-Analysis/)**
+2. **[U.S. Public Debt Analysis]
    - Analyzed historical U.S. public debt data.
    - Examined monthly and annual changes, growth rates, and historical trends.
    - Developed an illustrative projection using historical growth.
 
 ### SQL Project
 
-3. **[U.S. Household Income Analysis](./US-Household-Income-SQL/)**
+3. **[U.S. Household Income Analysis]
    - Investigated two large U.S. household income datasets using MySQL.
    - Performed data quality assessment and relationship validation.
    - Developed SQL queries for cleaning and exploratory analysis.
 
 ### Power BI Projects
 
-4. **[HR Workforce Analytics & Employee Attrition Dashboard](./HR-Workforce-Analytics/)**
+4. **[HR Workforce Analytics & Employee Attrition Dashboard]
    - Built a four-page interactive dashboard.
    - Used Power Query, data modeling, and DAX measures.
    - Analyzed workforce demographics, employee attrition, compensation, and satisfaction.
@@ -47,7 +47,7 @@ Additional Power BI dashboards are included in this portfolio.
 
 ### Tableau Project
 
-5. **[Call Center Performance Dashboard](./Tableau-Call-Center/)**
+5. **[Call Center Performance Dashboard]
    - Analyzed 5,000 call records.
    - Examined call volume, answer rates, resolution rates, agent performance, and customer satisfaction.
    - Developed an interactive dashboard with filters and KPI visualizations.
