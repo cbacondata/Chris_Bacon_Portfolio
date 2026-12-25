@@ -1,0 +1,265 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chris Bacon | Data Analytics Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #263449;
+  line-height: 1.6;
+}
+header {
+  background: #14243a;
+  color: white;
+  padding: 65px 20px;
+  text-align: center;
+}
+header h1 { font-size: 42px; margin: 0 0 8px; }
+header h2 { font-size: 20px; font-weight: 400; color: #b9d8f5; }
+header p { max-width: 720px; margin: 18px auto; }
+nav { margin-top: 25px; }
+nav a {
+  color: white; text-decoration: none;
+  margin: 0 12px; font-weight: bold;
+}
+nav a:hover { color: #77c4ff; }
+.container { max-width: 1050px; margin: auto; padding: 35px 20px; }
+section { margin-bottom: 45px; }
+h2.section-title {
+  color: #14243a;
+  border-bottom: 3px solid #2d83c5;
+  padding-bottom: 8px;
+  margin-bottom: 22px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.07);
+}
+.card h3 { color: #174e7b; margin-top: 0; }
+.tags { color: #2877ae; font-size: 13px; font-weight: bold; }
+.card a, .button {
+  color: #1769a6;
+  font-weight: bold;
+  text-decoration: none;
+}
+.card a:hover { text-decoration: underline; }
+.skills {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+.skills strong { color: #174e7b; }
+#tableau-image {
+  width: 100%;
+  border-radius: 7px;
+  margin: 10px 0;
+}
+.contact {
+  background: #e5eef7;
+  padding: 25px;
+  border-radius: 10px;
+}
+footer {
+  background: #14243a;
+  color: #dce6f0;
+  text-align: center;
+  padding: 22px;
+}
+@media(max-width:600px) {
+  header h1 { font-size: 32px; }
+  nav a { display: inline-block; margin: 6px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Chris Bacon</h1>
+  <h2>Data Analytics | Business Intelligence | Reporting</h2>
+  <p>
+    I use SQL, Excel, Power BI, and Tableau to clean data,
+    investigate trends, develop meaningful metrics, and build
+    interactive dashboards that communicate business insights.
+  </p>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+
+<section id="projects">
+  <h2 class="section-title">Featured Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>HR Workforce Analytics & Employee Attrition</h3>
+      <p class="tags">POWER BI | POWER QUERY | DAX</p>
+      <p>
+        Built a four-page interactive workforce dashboard analyzing
+        employee demographics, attrition, compensation, job satisfaction,
+        and workforce trends. Cleaned data, developed a relational model,
+        and created DAX measures for key performance indicators.
+      </p>
+      <a href="https://github.com/cbacondata/Chris_Bacon_Portfolio">
+        View Power BI portfolio →
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>NYC Bus Breakdowns & Delays Analysis</h3>
+      <p class="tags">EXCEL | DATA CLEANING | STATISTICS</p>
+      <p>
+        Cleaned and analyzed over 282,000 incident records to investigate
+        bus breakdowns, delay patterns, contractors, boroughs, and incident
+        causes. Applied chi-square testing and Cramér's V to examine
+        relationships between categorical variables.
+      </p>
+      <a href="https://github.com/cbacondata/Chris_Bacon_Portfolio/blob/main/NYC_Bus_Breakdowns_Delays_Analysis_Completed.xlsx">
+        View Excel project →
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>U.S. Public Debt Analysis</h3>
+      <p class="tags">EXCEL | FINANCIAL ANALYSIS</p>
+      <p>
+        Analyzed historical U.S. public debt from 1993 through 2023.
+        Calculated monthly and annual changes, percentage growth,
+        compound annual growth rates, and an illustrative projection.
+      </p>
+      <a href="https://github.com/cbacondata/Chris_Bacon_Portfolio/blob/main/US%20Debt_Tracker_Project_Completed.xlsx">
+        View Excel project →
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>U.S. Household Income Data Analysis</h3>
+      <p class="tags">SQL | MYSQL 8.0</p>
+      <p>
+        Used SQL to clean, validate, and analyze more than 32,000
+        geographic records and corresponding income statistics.
+        Investigated duplicates, missing values, data inconsistencies,
+        and relationships between datasets.
+      </p>
+      <a href="https://github.com/cbacondata/Chris_Bacon_Portfolio/blob/main/House_Hold_Income_Queries_Completed.sql">
+        View SQL project →
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Call Center Performance Dashboard</h3>
+      <p class="tags">TABLEAU | DATA VISUALIZATION</p>
+      <p>
+        Analyzed 5,000 call records to evaluate call volume, answer rates,
+        resolution rates, agent performance, and customer satisfaction.
+        Developed KPI visualizations and an interactive dashboard.
+      </p>
+      <img id="tableau-image" src="Tableau_Completed.png"
+           alt="Tableau Call Center Performance Dashboard">
+      <a href="https://github.com/cbacondata/Chris_Bacon_Portfolio/blob/main/Tableau_Completed.png">
+        View dashboard image →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skills">
+    <strong>Business Intelligence & Visualization</strong><br>
+    Power BI, Tableau, dashboards, KPI development, DAX measures,
+    calculated fields, charts, and interactive filters.
+  </div>
+  <div class="skills">
+    <strong>SQL & Data Analysis</strong><br>
+    MySQL, joins, aggregations, subqueries, window functions,
+    CASE statements, data validation, and exploratory analysis.
+  </div>
+  <div class="skills">
+    <strong>Excel & Data Preparation</strong><br>
+    Excel formulas, Power Query, data cleaning, transformation,
+    statistical analysis, trend analysis, and reporting.
+  </div>
+  <div class="skills">
+    <strong>Analytical Methods</strong><br>
+    Data quality assessment, duplicate investigation, missing-data
+    analysis, chi-square testing, Cramér's V, and data storytelling.
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>
+      I am an aspiring data analyst with a background in healthcare
+      technology, IT support, and AI data evaluation. I have developed
+      hands-on experience with SQL, Excel, Power BI, and Tableau through
+      independent projects and professional training.
+    </p>
+    <p>
+      My technical background has given me experience troubleshooting
+      complex problems, following established procedures, validating
+      information, documenting results, and maintaining quality standards.
+    </p>
+    <p>
+      Through my analytics projects, I have worked with real-world datasets
+      to investigate data quality, analyze trends, develop KPIs, build
+      dashboards, and communicate findings.
+    </p>
+    <p>
+      I am seeking an entry-level opportunity in data analytics,
+      reporting, or business intelligence where I can apply my skills
+      and contribute to data-driven decision-making.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact">
+    <p><strong>Location:</strong> Grand Rapids, Michigan</p>
+    <p><strong>Email:</strong>
+      <a href="mailto:cbacon1@gmail.com">cbacon1@gmail.com</a>
+    </p>
+    <p><strong>LinkedIn:</strong>
+      <a href="https://www.linkedin.com/in/chrisrbacon/" target="_blank">
+        View my LinkedIn profile
+      </a>
+    </p>
+    <p><strong>GitHub:</strong>
+      <a href="https://github.com/cbacondata/Chris_Bacon_Portfolio" target="_blank">
+        View my project repository
+      </a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Chris Bacon | Data Analytics Portfolio</p>
+</footer>
+
+</body>
+</html>
